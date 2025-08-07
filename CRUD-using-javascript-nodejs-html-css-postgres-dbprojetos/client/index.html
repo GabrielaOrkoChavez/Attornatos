@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="stylesheet.css" />
+  <title>FullStact web app</title>
+</head>
+<body>
+  <main>
+    
+    <section id="insert-section">
+      <label>Advogado OAB: </label>
+      <input type="text" id="oab-input" />
+      <label>Cliente: </label>
+      <input type="text" id="cliente-input" />
+      <label>Status: </label>
+      <input type="text" id="status-input" />
+      <label>Número do processo: </label>
+      <input type="number" id="numeroprocesso-input" />
+      <label>Data de Abertura: </label>
+      <input type="date" id="dataabertura-input" />
+      <button id="add-btn">Adicionar</button>
+    </section>
+
+    <br /><br /><br />
+
+    <div>
+      <input placeholder="search by name" id="search-input" />
+      <button id="search-btn">Search</button>
+    </div>
+
+    <table id="table">
+      <thead>
+        <tr>
+          <th>Advogado OAB</th>
+          <th>Cliente</th>
+          <th>Status</th>
+          <th>Número do processo</th>
+          <th>Data de Abertura</th>
+          <th>Deletar</th>
+          <th>Editar</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      </tbody>
+    </table>
+  </main>
+
+  
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Editar</h2>
+      <form id="update-form">
+        <label>Advogado OAB:</label>
+        <input type="text" id="update-oab-input" /><br />
+        <label>Cliente:</label>
+        <input type="text" id="update-cliente-input" /><br />
+        <label>Status:</label>
+        <input type="text" id="update-status-input" /><br />
+        <label>Número do processo:</label>
+        <input type="number" id="update-numeroprocesso-input" /><br />
+        <label>Data de Abertura:</label>
+        <input type="text" id="update-dataabertura-input" /><br />
+        
+        <button type="button" id="update-btn">Atualizar</button>
+      </form>
+      <button type="button" id="close-modal-btn">Fechar</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
